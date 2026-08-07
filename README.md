@@ -2,10 +2,9 @@
 
 🎨 **FullStack Developer** | 🏆 **Competitive Programmer**
 
-- 🌱 Currently working on: **VillaEase – A room booking platform**
-- 🎯 Focused on: React, TailwindCSS, REST APIs
+- 🌱 Currently working on: **NeoScape Properties  – A property and tenant management platform**
+- 🎯 Focused on: React, FastAPI
 - 🏆 Regular participant in coding contests (HackerRank, Codeforces, LeetCode, Vjudge)
-- 🎨 I also design intuitive UI/UX prototypes in **Figma**
 - ⚡ Fun fact: I love creating sleek UI that feels simple but powerful ✨
 
 ---
