@@ -2,7 +2,7 @@
 
 🎨 **FullStack Developer** | 🏆 **Competitive Programmer**
 
-- 🌱 Currently working on: **NeoScape Properties  – A property and tenant management platform**
+- 🌱 Currently working on: **NeoScape Properties**,**DVSA**,**Atik Bus Service**,**Homenet** and "BritSpark "for **FazeSoft**
 - 🎯 Focused on: React, FastAPI
 - 🏆 Regular participant in coding contests (HackerRank, Codeforces, LeetCode, Vjudge)
 - ⚡ Fun fact: I love creating sleek UI that feels simple but powerful ✨
