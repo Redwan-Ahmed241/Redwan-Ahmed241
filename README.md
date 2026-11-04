@@ -1,67 +1,72 @@
 ![Dynamic Skill Banner](./profile-dynamic-skill-banner.svg)
 
-🎨 **FullStack Developer** | 🏆 **Competitive Programmer**
+# Shah Redwan Ahmed
 
-- 🌱 Currently working on: **NeoScape Properties**,**DVSA**,**Atik Bus Service**,**Homenet** and "BritSpark "for **FazeSoft**
-- 🎯 Focused on: React, FastAPI
-- 🏆 Regular participant in coding contests (HackerRank, Codeforces, LeetCode, Vjudge)
-- ⚡ Fun fact: I love creating sleek UI that feels simple but powerful ✨
+**CTO & Co-Founder at [FazeSoft](https://fazesoft.com)** | Software Engineer | Competitive Programmer
 
----
+I build web products and lead a small team that delivers software for clients in the UK and Bangladesh. I study Computer Science & Engineering at United International University, Dhaka.
 
-## 🛠 Tech Stack
-
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+- Currently working on: **Homenet**, **Passtid**, **NeoScape Properties**, **DVSA**, **Atik Bus Service** and **BritSpark**
+- Focused on: React, Next.js and FastAPI
+- 20% co-owner of **HomeNetBD**, a property marketplace for Bangladesh
+- Regular participant in coding contests (HackerRank, Codeforces, LeetCode, Vjudge)
 
 ---
 
-## 🚀 Featured Projects
+## Tech Stack
 
-📌 [**VillaEase – Room Booking App**](https://manchestervillas.netlify.app/)
-*Full-stack app for managing villas & rooms with admin panel (React + Django)*
-
-📌 [**Wandernest: A Travel and Tourism based website**](https://wandernestbd.netlify.app/)
-
-📌 [**BazarLTD: An e-commerce website**](https://baarltd22.surge.sh/) ([GitHub](https://github.com/Md-Sifat-code/BazarLTD))
-
-📌 [**TenmanBD website: An ERP system**](https://tenmanbd.com/) ([GitHub](https://github.com/hrid0yyy/tenmanbd))
-
-📌 University Event Administration System
-
-📌 Shopify Store for upWork client
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 ---
 
-## 🏆 Competitive Programming & Certifications
+## Featured Projects
 
-### 🥇 HackerRank Achievements
-- ⭐⭐⭐⭐⭐ Problem Solving
-- ⭐⭐⭐⭐⭐ C++
+**Homenet (HomeNetBD)**, property marketplace.
+A marketplace for Bangladesh that aims to make buying and renting more trustworthy, with verified listings and map-based search. I co-own the company (20%), set up the NestJS API foundation, and built saved properties, notifications, map address lookup and Google sign-in.
+
+**Passtid**, appointment booking assistant (in development).
+Helps people in the UK find a Swedish embassy appointment in London. Users set the days and hours they can attend and see how busy each slot is.
+
+**[NeoScape Properties](https://neoscapeproperties.co.uk/)**, property management platform. ([GitHub](https://github.com/Redwan-Ahmed241/NeoScape-Properties-LTD))
+A public listings site, an admin workspace and a tenant portal for a UK property firm. It replaced spreadsheet rent tracking and manual tenant onboarding.
+
+**[WanderNest BD](https://wandernestbd.netlify.app/)**, travel platform. ([GitHub](https://github.com/Redwan-Ahmed241/Wandernest-Software))
+Users plan custom trips and book tours, hotels and flights in one place.
+
+**Shohay**, flood relief platform. ([Frontend](https://github.com/Redwan-Ahmed241/Shohay-by-ResQTechXDevDynasty), [Backend](https://github.com/Redwan-Ahmed241/Shohoy-Backend))
+Citizens ask for help without an account, coordinators verify requests and send volunteers, and drone detections can become rescue requests.
+
+**VillaEase**, room booking for a Manchester vacation-rental business. ([GitHub](https://github.com/Redwan-Ahmed241/RoomBooking-app))
+Guests see live availability, book and pay online, and the owner manages everything from an admin dashboard.
+
+**BazarLTD**, e-commerce store. ([GitHub](https://github.com/Redwan-Ahmed241/BazarLimited-CS))
+I built the storefront (products, cart, checkout) and connected it to the backend API.
+
+**[Tenman BD](https://tenmanbd.com/)**, corporate website. ([GitHub](https://github.com/hrid0yyy/tenmanbd))
+A website for a multi-brand business group in Bangladesh, bringing its service lines into one place.
+
+Earlier work: University Event Administration System (PHP), and a Shopify store for an Upwork client.
+
+---
+
+## Awards and Competitive Programming
+
+- Best Code Quality, UIU HackDay 2026 (team One Last Time)
+- 2nd Runner-Up, UIU CSE Project Show 2026 (ResQTech, a drone-based flood detection system)
+- 6th Place, Smart Bangladesh Programming Contest 2023
+- HackerRank 5 stars in Problem Solving and C++
 
 [![HackerRank](https://img.shields.io/badge/-HackerRank-2EC866?logo=HackerRank&logoColor=fff&style=flat)](https://www.hackerrank.com/RedCodes)
 
----
-
-### 📜 HackerRank Certifications
-- ✅ Problem Solving (Basic)
-- ✅ Problem Solving (Intermediate)
-- ✅ Python (Basic)
-- ✅ JavaScript (Basic)
-- ✅ JavaScript (Intermediate)
-- ✅ SQL (Basic)
-- ✅ CSS (Basic)
-- ✅ Java (Basic)
-- ✅ React (Basic)
+**HackerRank certifications:** Problem Solving (Basic, Intermediate), Python (Basic), JavaScript (Basic, Intermediate), SQL (Basic), CSS (Basic), Java (Basic), React (Basic)
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
-  
+
 [![](https://github-readme-stats.vercel.app/api?username=Redwan-Ahmed241&show_icons=true&theme=tokyonight)](https://github.com/Redwan-Ahmed241) [![](https://github-readme-stats.vercel.app/api/top-langs/?username=Redwan-Ahmed241&layout=compact&theme=tokyonight)](https://github.com/Redwan-Ahmed241)
-
-
 
 [![Profile Views](https://komarev.com/ghpvc/?username=Redwan-Ahmed241&label=Profile%20Views&color=blue&style=flat)](https://github.com/Redwan-Ahmed241)
 
@@ -69,13 +74,15 @@
 
 ---
 
-## 🌐 Connect with Me
+## Connect with Me
 
 <div align="left">
   <a href="https://Redwan-Ahmed241.github.io" target="_blank">
     <img src="https://img.shields.io/badge/Developer_Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Developer Portfolio" />
   </a>
- 
+  <a href="https://fazesoft.com" target="_blank">
+    <img src="https://img.shields.io/badge/FazeSoft-FF9800?style=for-the-badge&logo=googlechrome&logoColor=white" alt="FazeSoft" />
+  </a>
   <a href="https://www.linkedin.com/in/shah-redwan-ahmed-78b149249/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -86,7 +93,3 @@
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </div>
-
-<br>
-
-⭐️ *“Code + Design + Problem Solving = Complete Developer.”*
