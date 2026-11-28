@@ -27,6 +27,9 @@ A marketplace for Bangladesh that aims to make buying and renting more trustwort
 **Passtid**, appointment booking assistant (in development).
 Helps people in the UK find a Swedish embassy appointment in London. Users set the days and hours they can attend and see how busy each slot is.
 
+**HireMate**, recruitment platform (FazeSoft product).
+Managers track candidates through each hiring stage and schedule interviews in one place. An AI resume parser reads incoming resumes, so screening no longer has to be done by hand. Built with React, FastAPI, Supabase and Groq Llama 3.3.
+
 **[NeoScape Properties](https://neoscapeproperties.co.uk/)**, property management platform. ([GitHub](https://github.com/Redwan-Ahmed241/NeoScape-Properties-LTD))
 A public listings site, an admin workspace and a tenant portal for a UK property firm. It replaced spreadsheet rent tracking and manual tenant onboarding.
 

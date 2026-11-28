@@ -51,8 +51,9 @@
   </g>
 
   <g filter="url(#glow-cyan)" class="st-main">
-    <text x="750" y="250" text-anchor="middle" dominant-baseline="middle" font-size="50" fill="#f0f6fc" letter-spacing="1">
-      Building Scalable Web Experiences
+    <text x="750" y="250" text-anchor="middle" font-size="42" fill="#f0f6fc" letter-spacing="1">
+      <tspan x="750" y="232">Building Scalable</tspan>
+      <tspan x="750" y="288">Web Experiences</tspan>
       <animate attributeName="opacity" values="0.9;1;0.9" dur="4s" repeatCount="indefinite" />
     </text>
   </g>
@@ -85,7 +86,7 @@
   <g transform="translate(300, 350)">
     <animateTransform attributeName="transform" type="translate" values="300 350; 295 350; 300 350" dur="6s" repeatCount="indefinite" begin="2.5s" />
     <use href="#node" width="160" height="60"/>
-    <text x="60" y="35" class="st-text" font-size="18" fill="#f0f6fc">MongoDB</text>
+    <text x="60" y="35" class="st-text" font-size="16" fill="#f0f6fc">PostgreSQL</text>
   </g>
 
   <g transform="translate(1040, 90)">
