@@ -2,13 +2,13 @@
 
 # Shah Redwan Ahmed
 
-**CTO & Co-Founder at [FazeSoft](https://fazesoft.com)** | Software Engineer | Competitive Programmer
+**Founder & CTO at [FazeSoft](https://fazesoft.com)** | Managing Director, HomeNet BD (Pvt) Limited | Software Engineer | Competitive Programmer
 
-I build web products and lead a small team that delivers software for clients in the UK and Bangladesh. I study Computer Science & Engineering at United International University, Dhaka.
+I build web products and lead a small team that delivers software for clients in the UK and Bangladesh. I graduated in Computer Science & Engineering from United International University, Dhaka, in November 2026.
 
 - Currently working on: **Homenet**, **Passtid**, **NeoScape Properties**, **DVSA**, **Atik Bus Service** and **BritSpark**
 - Focused on: React, Next.js and FastAPI
-- 20% co-owner of **HomeNetBD**, a property marketplace for Bangladesh
+- Managing Director and 20% co-owner of **HomeNet BD (Pvt) Limited**, a property marketplace for Bangladesh
 - Regular participant in coding contests (HackerRank, Codeforces, LeetCode, Vjudge)
 
 ---
@@ -22,7 +22,7 @@ I build web products and lead a small team that delivers software for clients in
 ## Featured Projects
 
 **Homenet (HomeNetBD)**, property marketplace.
-A marketplace for Bangladesh that aims to make buying and renting more trustworthy, with verified listings and map-based search. I co-own the company (20%), set up the NestJS API foundation, and built saved properties, notifications, map address lookup and Google sign-in.
+A marketplace for Bangladesh that aims to make buying and renting more trustworthy, with verified listings and map-based search. I am Managing Director and co-own the company (20%), set up the NestJS API foundation, and built saved properties, notifications, map address lookup and Google sign-in.
 
 **Passtid**, appointment booking assistant (in development).
 Helps people in the UK find a Swedish embassy appointment in London. Users set the days and hours they can attend and see how busy each slot is.
