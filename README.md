@@ -4,7 +4,7 @@
 
 **Founder & CTO at [FazeSoft](https://fazesoft.com)** | Managing Director, HomeNet BD (Pvt) Limited | Software Engineer | Competitive Programmer
 
-I build web products and lead a small team that delivers software for clients in the UK and Bangladesh. I graduated in Computer Science & Engineering from United International University, Dhaka, in November 2026.
+I build web products and lead a small team that delivers software for clients in the UK and Bangladesh. I graduated in Computer Science & Engineering from United International University, Dhaka, in 2026.
 
 - Currently working on: **Homenet**, **Passtid**, **NeoScape Properties**, **DVSA**, **Atik Bus Service** and **BritSpark**
 - Focused on: React, Next.js and FastAPI
